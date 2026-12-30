@@ -1,0 +1,14 @@
+node_modules/
+.npm-cache/
+client/dist/
+coverage/
+.env
+.env.*
+server/.env.test
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+server/.env.atlas-ip-updater
